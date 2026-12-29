@@ -1,0 +1,11 @@
+# 설치할 Python 패키지: 없음
+# 이 프로젝트에는 Python 코드가 없습니다. (pip install -r requirements.txt 로 설치되는 항목 없음)
+#
+# 실행에 필요한 환경 (pip 대상 아님)
+# 1) 나나 연동 스크립트 (ai_agent/config/*.mjs)
+#    - Node.js 20.12 이상
+#    - Node.js 내장 모듈만 사용하므로 npm install 불필요
+#    - ai_agent/config/ 폴더는 Git에서 제외되므로 별도로 준비해야 합니다.
+# 2) React 템플릿 (lecture1/_template_settings)
+#    - 패키지 목록은 해당 폴더의 package.json 에서 관리합니다.
+#    - 해당 폴더에서 npm install 실행
