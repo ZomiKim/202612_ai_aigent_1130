@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>PURE FIZZ. 탄산수 광고 Y2K 1080</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Jua&display=block">
+<style>
+  /* design_skill/y2k_design.md - Holographic Pastel (Dream Sky) */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+  .ad { position: relative; width: 1080px; height: 1080px; overflow: hidden; isolation: isolate; }
+  .ad > img { position: absolute; inset: 0; width: 1080px; height: 1080px; filter: brightness(1.08) contrast(1.05); }
+  .layer { position: absolute; inset: 0; }
+  .tint { background: linear-gradient(165deg, #B391F1 0%, #92CEF0 38%, #EFD3EF 66%, #F071B0 100%); mix-blend-mode: multiply; opacity: .8; }
+  .holo { background: linear-gradient(120deg, rgba(240,113,176,.7), rgba(146,206,240,.5) 45%, rgba(255,243,168,.45) 70%, rgba(179,145,241,.7)); mix-blend-mode: soft-light; }
+  .glow-bg { background: radial-gradient(circle at 46% 52%, rgba(255,255,255,.34), transparent 46%); mix-blend-mode: screen; }
+  .frame { position: absolute; inset: 18px; border: 6px solid rgba(255,255,255,.92); border-radius: 40px;
+    box-shadow: 0 0 24px rgba(255,255,255,.8), inset 0 0 24px rgba(255,255,255,.6); }
+  svg { position: absolute; overflow: visible; }
+  .title { left: 0; top: 0; }
+  .title text { font-family: 'Baloo 2', sans-serif; font-weight: 800; text-anchor: middle; stroke-linejoin: round; }
+  .pill { position: absolute; top: 448px; left: 874px; transform: translateX(-50%) rotate(-3deg); white-space: nowrap;
+    padding: 12px 24px 9px; border-radius: 999px; background: rgba(255,255,255,.93); border: 4px solid #B391F1;
+    box-shadow: 0 8px 0 rgba(59,42,107,.22); font-family: 'Jua', 'Malgun Gothic', sans-serif; font-size: 30px; color: #3B2A6B; }
+  .st { filter: drop-shadow(0 6px 8px rgba(59,42,107,.28)); }
+  .st .b { stroke: #fff; stroke-width: 9; stroke-linejoin: round; paint-order: stroke; }
+  .glow { filter: drop-shadow(0 0 8px #F092CD) drop-shadow(0 0 4px #92CEF0); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <img src="Gemini_Generated_Image_e134067120619288.jpeg" alt="탄산수 유리병과 얼음이 담긴 잔">
+  <div class="layer tint"></div>
+  <div class="layer holo"></div>
+  <div class="layer glow-bg"></div>
+  <div class="frame"></div>
+
+  <svg class="title" width="1080" height="440" viewBox="0 0 1080 440">
+    <defs>
+      <linearGradient id="f1" x1="0" y1="108" x2="0" y2="222" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#FFFFFF"/><stop offset=".38" stop-color="#FF9BD0"/><stop offset=".72" stop-color="#F0429A"/><stop offset="1" stop-color="#8B5CE6"/>
+      </linearGradient>
+      <linearGradient id="f2" href="#f1" y1="248" y2="362"/>
+      <g id="words" style="font-family:'Baloo 2',sans-serif;font-weight:800;text-anchor:middle;stroke-linejoin:round">
+        <text x="874" y="214" font-size="148" transform="rotate(-5 874 170)">PURE</text>
+        <text x="874" y="354" font-size="148" transform="rotate(3 874 310)">FIZZ.</text>
+      </g>
+    </defs>
+    <use href="#words" transform="translate(0 10)" fill="#3B2A6B" stroke="#3B2A6B" stroke-width="28" opacity=".28"/>
+    <use href="#words" fill="#3B2A6B" stroke="#3B2A6B" stroke-width="28"/>
+    <use href="#words" fill="#fff" stroke="#fff" stroke-width="16"/>
+    <text x="874" y="214" font-size="148" transform="rotate(-5 874 170)" fill="url(#f1)" stroke="#C2187A" stroke-width="3" paint-order="stroke">PURE</text>
+    <text x="874" y="354" font-size="148" transform="rotate(3 874 310)" fill="url(#f2)" stroke="#C2187A" stroke-width="3" paint-order="stroke">FIZZ.</text>
+  </svg>
+
+  <div class="pill">물, 그리고 기포. 끝.</div>
+  <div id="deco"></div>
+</div>
+<script>
+  // 직접 그린 스티커, 비눗방울, 반짝임
+  const shapes = {
+    bubble: () => `<circle cx="50" cy="50" r="47" fill="url(#bub)" stroke="#fff" stroke-width="2"/><ellipse cx="33" cy="29" rx="14" ry="8" fill="#fff" opacity=".95" transform="rotate(-38 33 29)"/><circle cx="72" cy="70" r="5" fill="#fff" opacity=".8"/>`,
+    heart: c => `<path class="b" fill="${c}" d="M50 88C20 66 6 50 6 32C6 18 17 9 30 9C39 9 46 14 50 22C54 14 61 9 70 9C83 9 94 18 94 32C94 50 80 66 50 88Z"/><ellipse cx="28" cy="28" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-35 28 28)"/>`,
+    star: c => `<path class="b" fill="${c}" d="M50 6L62 36L95 39L70 61L78 93L50 76L22 93L30 61L5 39L38 36Z"/><ellipse cx="42" cy="44" rx="9" ry="5" fill="#fff" opacity=".8" transform="rotate(-35 42 44)"/>`,
+    butterfly: c => `<path class="b" fill="${c}" d="M50 48C38 14 6 6 6 30C6 46 22 52 38 52C18 56 14 88 34 88C45 88 49 70 50 60C51 70 55 88 66 88C86 88 82 56 62 52C78 52 94 46 94 30C94 6 62 14 50 48Z"/><path stroke="#3B2A6B" stroke-width="5" stroke-linecap="round" d="M50 36V68"/>`,
+    spark: () => `<path fill="#fff" d="M50 0C54 34 66 46 100 50C66 54 54 66 50 100C46 66 34 54 0 50C34 46 46 34 50 0Z"/>`
+  };
+  const deco = document.getElementById('deco');
+  deco.insertAdjacentHTML('beforeend', `<svg width="0" height="0"><radialGradient id="bub" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#fff" stop-opacity=".04"/><stop offset=".8" stop-color="#92CEF0" stop-opacity=".35"/><stop offset=".92" stop-color="#F092CD" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></radialGradient></svg>`);
+  const put = (kind, x, y, s, rot, color, cls) => deco.insertAdjacentHTML('beforeend',
+    `<svg class="${cls}" style="left:${x}px;top:${y}px;transform:rotate(${rot}deg)" width="${s}" height="${s}" viewBox="0 0 100 100">${shapes[kind](color)}</svg>`);
+  [[48,52,150],[232,188,84],[96,330,56],[296,66,44],[214,520,118],[52,660,64],[288,742,46],[696,500,54],[1000,520,40],[86,900,96],[300,940,50],[664,56,58],[950,912,120],[716,940,48],[340,300,30]
+  ].forEach(([x,y,s]) => put('bubble',x,y,s,0,null,''));
+  [['butterfly',218,330,100,-18,'#B391F1'],['heart',58,486,82,-16,'#F071B0'],['star',300,162,66,14,'#FFF08A'],
+   ['star',60,798,70,-12,'#92CEF0'],['heart',312,852,56,14,'#B391F1'],['butterfly',946,832,92,18,'#92CEF0'],
+   ['star',704,868,58,12,'#F092CD'],['heart',676,420,52,16,'#F071B0']
+  ].forEach(([k,x,y,s,r,c]) => put(k,x,y,s,r,c,'st'));
+  [[196,80,48],[64,236,30],[340,432,40],[150,600,24],[356,622,28],[210,876,36],[640,150,34],[1008,66,40],[1010,392,30],
+   [684,640,22],[1006,742,44],[612,1006,30],[400,56,24],[180,996,26],[850,990,22],[706,340,24]
+  ].forEach(([x,y,s]) => put('spark',x,y,s,0,null,'glow'));
+</script>
+</body>
+</html>

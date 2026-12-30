@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>투명 바디 무선 이어폰 광고 1080</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Noto+Sans+KR:wght@500&display=block">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+  .ad { position: relative; width: 1080px; height: 1080px; overflow: hidden; }
+  .ad img { position: absolute; left: 0; width: 1080px; height: 1080px; }
+  .photo { top: 84px; }
+  /* 상단 여백: 사진 위쪽을 거울처럼 이어 붙임 */
+  .mirror { top: -996px; transform: scaleY(-1); }
+  .veil { position: absolute; inset: 0 0 auto 0; height: 340px;
+    background: linear-gradient(180deg, rgba(240,241,248,.94) 0%, rgba(240,241,248,.82) 55%, rgba(240,241,248,0) 100%); }
+  h1 { position: absolute; top: 66px; width: 100%; text-align: center; white-space: nowrap;
+    font-family: 'Unbounded', sans-serif; font-weight: 800; font-size: 62px; line-height: 1.2; letter-spacing: -1px;
+    background: linear-gradient(92deg, #1F3F7A 0%, #3B2A6B 55%, #6A3FA8 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p { position: absolute; top: 166px; width: 100%; text-align: center;
+    font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif; font-weight: 500; font-size: 32px;
+    letter-spacing: -0.5px; color: #2E2852; }
+  .spark { position: absolute; fill: #fff; filter: drop-shadow(0 0 8px #8fb8ff) drop-shadow(0 0 3px #b391f1); }
+</style>
+</head>
+<body>
+<div class="ad">
+  <img class="mirror" src="사진.jpeg" alt="">
+  <img class="photo" src="사진.jpeg" alt="투명 바디 무선 이어폰과 충전 케이스">
+  <div class="veil"></div>
+  <h1>NOISE OFF, VIBE ON</h1>
+  <p>속이 다 보이는 투명함. 밀도 높은 사운드.</p>
+  <svg class="spark" style="left:52px;top:150px" width="46" height="46" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+  <svg class="spark" style="left:988px;top:30px" width="34" height="34" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+  <svg class="spark" style="left:936px;top:186px" width="22" height="22" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>
+</div>
+</body>
+</html>

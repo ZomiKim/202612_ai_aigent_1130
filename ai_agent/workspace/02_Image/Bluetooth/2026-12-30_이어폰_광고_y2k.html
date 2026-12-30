@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>블루투스 이어폰 광고 Y2K 1080</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Jua&display=block">
+<style>
+  /* design_skill/y2k_design.md - Holographic Pastel */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; }
+  .ad { position: relative; width: 1080px; height: 1080px; overflow: hidden; }
+  .ad > img { position: absolute; left: 0; width: 1080px; height: 1080px; filter: saturate(1.2) brightness(1.03); }
+  .photo { top: 84px; }
+  .mirror { top: -996px; transform: scaleY(-1); }
+  .layer { position: absolute; inset: 0; }
+  /* 홀로그램: 가장자리와 상단에 진하게, 제품 주변은 옅게 */
+  .holo { background: linear-gradient(135deg, #F071B0, #B391F1 35%, #92CEF0 70%, #F0EDF1); mix-blend-mode: soft-light; }
+  .edge { background:
+      linear-gradient(180deg, rgba(211,190,246,.96) 0, rgba(239,211,239,.85) 180px, rgba(239,211,239,0) 340px),
+      radial-gradient(circle at 50% 58%, transparent 52%, rgba(240,113,176,.34) 74%, rgba(179,145,241,.55) 100%); }
+  .frame { position: absolute; inset: 18px; border: 6px solid rgba(255,255,255,.9); border-radius: 40px;
+    box-shadow: 0 0 24px rgba(255,255,255,.8), inset 0 0 24px rgba(255,255,255,.6); }
+  svg { position: absolute; overflow: visible; }
+  .title { left: 0; top: 0; }
+  .title text { font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 100px; text-anchor: middle; stroke-linejoin: round; }
+  .pill { position: absolute; top: 188px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+    padding: 10px 38px 8px; border-radius: 999px; background: rgba(255,255,255,.92); border: 4px solid #B391F1;
+    box-shadow: 0 8px 0 rgba(59,42,107,.22); font-family: 'Jua', 'Malgun Gothic', sans-serif; font-size: 34px; color: #3B2A6B; }
+  .st { filter: drop-shadow(0 6px 8px rgba(59,42,107,.28)); }
+  .st .b { stroke: #fff; stroke-width: 9; stroke-linejoin: round; paint-order: stroke; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <img class="mirror" src="사진.jpeg" alt="">
+  <img class="photo" src="사진.jpeg" alt="투명 바디 블루투스 이어폰과 충전 케이스">
+  <div class="layer holo"></div>
+  <div class="layer edge"></div>
+  <div class="frame"></div>
+
+  <svg class="title" width="1080" height="240" viewBox="0 0 1080 240">
+    <defs>
+      <path id="arc" d="M 40 168 Q 540 88 1040 168"/>
+      <linearGradient id="fill" x1="0" y1="55" x2="0" y2="160" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#FFFFFF"/><stop offset=".38" stop-color="#FF9BD0"/>
+        <stop offset=".72" stop-color="#F0429A"/><stop offset="1" stop-color="#8B5CE6"/>
+      </linearGradient>
+    </defs>
+    <text fill="#3B2A6B" opacity=".25" transform="translate(0 10)" stroke="#3B2A6B" stroke-width="28"><textPath href="#arc" startOffset="50%">NOISE OFF, VIBE ON</textPath></text>
+    <text fill="#3B2A6B" stroke="#3B2A6B" stroke-width="28"><textPath href="#arc" startOffset="50%">NOISE OFF, VIBE ON</textPath></text>
+    <text fill="#fff" stroke="#fff" stroke-width="16"><textPath href="#arc" startOffset="50%">NOISE OFF, VIBE ON</textPath></text>
+    <text fill="url(#fill)" stroke="#C2187A" stroke-width="3" paint-order="stroke"><textPath href="#arc" startOffset="50%">NOISE OFF, VIBE ON</textPath></text>
+  </svg>
+
+  <div class="pill">속이 다 보이는 투명함. 밀도 높은 사운드.</div>
+
+  <div id="deco"></div>
+</div>
+<script>
+  // 직접 그린 스티커와 반짝임 (타사 로고·캐릭터 사용 안 함)
+  const shapes = {
+    heart: c => `<path class="b" fill="${c}" d="M50 88C20 66 6 50 6 32C6 18 17 9 30 9C39 9 46 14 50 22C54 14 61 9 70 9C83 9 94 18 94 32C94 50 80 66 50 88Z"/><ellipse cx="28" cy="28" rx="10" ry="6" fill="#fff" opacity=".8" transform="rotate(-35 28 28)"/>`,
+    star: c => `<path class="b" fill="${c}" d="M50 6L62 36L95 39L70 61L78 93L50 76L22 93L30 61L5 39L38 36Z"/><ellipse cx="42" cy="44" rx="9" ry="5" fill="#fff" opacity=".8" transform="rotate(-35 42 44)"/>`,
+    butterfly: c => `<path class="b" fill="${c}" d="M50 48C38 14 6 6 6 30C6 46 22 52 38 52C18 56 14 88 34 88C45 88 49 70 50 60C51 70 55 88 66 88C86 88 82 56 62 52C78 52 94 46 94 30C94 6 62 14 50 48Z"/><path stroke="#3B2A6B" stroke-width="5" stroke-linecap="round" d="M50 36V68"/>`,
+    cd: () => `<circle class="b" cx="50" cy="50" r="45" fill="#D2D1F1"/>` +
+      ['#F071B0','#FFF3A8','#92CEF0','#B391F1','#F092CD','#A8F0E0'].map((c,i)=>`<path fill="${c}" opacity=".85" transform="rotate(${i*60} 50 50)" d="M50 50L50 5A45 45 0 0 1 89 27.5Z"/>`).join('') +
+      `<circle cx="50" cy="50" r="15" fill="#fff" opacity=".9"/><circle cx="50" cy="50" r="6" fill="#5889CF"/>`,
+    spark: () => `<path fill="#fff" d="M50 0C54 34 66 46 100 50C66 54 54 66 50 100C46 66 34 54 0 50C34 46 46 34 50 0Z"/>`
+  };
+  const put = (kind, x, y, s, rot, color, cls) => {
+    document.getElementById('deco').insertAdjacentHTML('beforeend',
+      `<svg class="${cls}" style="left:${x}px;top:${y}px;transform:rotate(${rot}deg)" width="${s}" height="${s}" viewBox="0 0 100 100">${shapes[kind](color)}</svg>`);
+  };
+  [['cd',-34,292,150,-12],['heart',116,438,86,-18,'#F071B0'],['butterfly',44,760,112,-20,'#B391F1'],
+   ['star',168,296,70,14,'#FFF08A'],['butterfly',876,292,108,16,'#92CEF0'],['star',962,446,66,-14,'#F092CD'],
+   ['heart',978,786,80,16,'#B391F1'],['cd',930,946,170,20],['star',408,962,72,-10,'#92CEF0'],['heart',520,996,54,12,'#F071B0']
+  ].forEach(([k,x,y,s,r,c]) => put(k,x,y,s,r,c,'st'));
+  [[46,96,54],[1000,58,42],[966,192,28],[92,206,30],[256,258,26],[786,238,46],[826,452,26],[60,540,38],[1016,372,30],
+   [238,890,40],[322,1020,26],[626,948,34],[690,1022,22],[890,882,44],[776,330,20],[196,620,22]
+  ].forEach(([x,y,s]) => put('spark',x,y,s,0,null,'glow'));
+  document.querySelectorAll('.glow').forEach(e => e.style.filter = 'drop-shadow(0 0 8px #F092CD) drop-shadow(0 0 4px #92CEF0)');
+</script>
+</body>
+</html>
